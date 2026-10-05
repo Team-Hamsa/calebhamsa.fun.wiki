@@ -17,7 +17,10 @@ gear in between and the winch turns half as fast but pushes twice as hard, so
 the iron weight counts as 2: still too much. Do it twice (a quarter as fast)
 and it counts as 1: up it goes. Gear it UP (big gear driving a small one) and
 it can't even lift a crate. More strength works too: two cranks, a motor with
-more batteries, or more water (or a longer fall) onto a water wheel. Real cranes, bike gears and
+more batteries, or more water (or a longer fall) onto a water wheel. (One
+battery's motor is as strong as one crank. The heavier its load, the more
+electricity it takes, and a **stalled** motor takes the most of all and only
+gets hot: see [⚙️ Gears](Gears).) Real cranes, bike gears and
 car gears all trade speed for strength.
 
 **Heavier = slower.** The closer the load is to the machine's strength, the
@@ -38,7 +41,12 @@ Ours does too. A hanging load can **never** pull the winch round by itself:
 take the crank away (or stop it) and the load just hangs there. Two cranks
 pushing opposite ways just as hard cancel out, so nothing is left to lift
 with: the winch stalls (red ⬇) and the load stays put. The load only comes
-down when something really turns the winch ↺, and then it helps. That means
+down when something really turns the winch ↺, and then it helps. ("Really"
+means a push you could see turn the gears with nothing on the rope, and at
+least a tenth as strong as the load's pull. A tiny trickle of electricity
+straying into a motor from a wire next door doesn't count: the catch stays
+on. At most the load creeps down as slowly as that trickle turns the gears,
+and it gives no push of its own.) That means
 a falling weight can't run a generator by itself here, and a heavy weight
 won't haul up a lighter one without a crank to start it. (A real winch with
 its catch lifted off would do both.)
