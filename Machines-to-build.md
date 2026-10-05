@@ -24,14 +24,17 @@ sing, but with 5 in one loop each gets too little and they all stay quiet
 
 ![A clicker and a note block in a loop](machines/music-machine.png)
 
-**U-tube.** Build a U out of glass and pour water into one side. Squished
-water pushes up the other side until both sides are the same height.
+**U-tube.** Build a U out of glass and pour water into one side. Deep water
+presses harder, so it pushes up the other side until both sides are the same
+height.
 
 ![Water level in both sides of a glass U-tube](machines/u-tube.png)
 
 **Water tower.** A tall tank with a pipe from its bottom. The water climbs the
 pipe and pours out of the end, because the end is lower than the water in the
-tank. (Make the pipe go higher than the water, and nothing comes out.)
+tank. (Make the pipe go higher than the water, and nothing comes out.) Try a
+taller tower, and put a water wheel with a block on top of it at the end of the
+pipe: every cell taller the tower is, the wheel gets a bit stronger.
 
 ![A water tower pushing water out of a low pipe](machines/water-tower.png)
 
@@ -49,7 +52,8 @@ wires straight on the turbine's sides stays dark: it needs a generator.)
 **Pump water uphill.** A pump (arrow pointing up) with water under it and a
 battery loop on its sides. The pump pushes the water up, against gravity.
 Try a taller shaft: one battery gets the water about 5 blocks up, slower and
-slower, and then it stops. Add a battery and it climbs higher.
+slower, and then it stops. Add a battery and it climbs higher. So does a
+second pump stood right on top of the first (wire it up too).
 
 ![A battery-powered pump lifting water](machines/pump-uphill.png)
 
